@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "nome": "Thor",
+    "especie": "Cachorro",
+    "raca": "Golden Retriever",
+    "idade": 5,
+    "sexo": "Macho",
+    "peso": "28kg",
+    "tutor": "Ana Souza",
+    "telefone": "(11) 99999-1111",
+    "imagem": "https://images.unsplash.com/photo-1558788353-f76d92427f16",
+    "historico": [
+      {
+        "data": "2025-01-10",
+        "descricao": "Consulta de rotina. Animal saudável."
+      },
+      {
+        "data": "2025-03-22",
+        "descricao": "Vacinação anual atualizada."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Mia",
+    "especie": "Gato",
+    "raca": "Siamês",
+    "idade": 3,
+    "sexo": "Fêmea",
+    "peso": "4kg",
+    "tutor": "Carlos Lima",
+    "telefone": "(11) 98888-2222",
+    "imagem": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131",
+    "historico": [
+      {
+        "data": "2025-02-14",
+        "descricao": "Tratamento para verminose concluído."
+      },
+      {
+        "data": "2025-04-01",
+        "descricao": "Consulta oftalmológica sem alterações."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Bob",
+    "especie": "Cachorro",
+    "raca": "Bulldog Francês",
+    "idade": 4,
+    "sexo": "Macho",
+    "peso": "12kg",
+    "tutor": "Fernanda Rocha",
+    "telefone": "(11) 97777-3333",
+    "imagem": "https://images.unsplash.com/photo-1583337130417-3346a1be7dee",
+    "historico": [
+      {
+        "data": "2025-01-20",
+        "descricao": "Consulta dermatológica. Dermatite leve tratada."
+      },
+      {
+        "data": "2025-05-10",
+        "descricao": "Reavaliação com melhora significativa."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Luna",
+    "especie": "Gato",
+    "raca": "Persa",
+    "idade": 6,
+    "sexo": "Fêmea",
+    "peso": "5kg",
+    "tutor": "João Pedro",
+    "telefone": "(11) 96666-4444",
+    "imagem": "https://images.unsplash.com/photo-1592194996308-7b43878e84a6",
+    "historico": [
+      {
+        "data": "2025-02-05",
+        "descricao": "Check-up geral sem alterações."
+      },
+      {
+        "data": "2025-06-01",
+        "descricao": "Vacinação e controle antiparasitário."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Rex",
+    "especie": "Cachorro",
+    "raca": "Pastor Alemão",
+    "idade": 7,
+    "sexo": "Macho",
+    "peso": "35kg",
+    "tutor": "Marcos Vinicius",
+    "telefone": "(11) 95555-5555",
+    "imagem": "https://images.unsplash.com/photo-1560807707-8cc77767d783",
+    "historico": [
+      {
+        "data": "2025-03-15",
+        "descricao": "Tratamento de articulação (joelho)."
+      },
+      {
+        "data": "2025-06-10",
+        "descricao": "Evolução positiva no quadro clínico."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Nina",
+    "especie": "Gato",
+    "raca": "Maine Coon",
+    "idade": 2,
+    "sexo": "Fêmea",
+    "peso": "6kg",
+    "tutor": "Juliana Alves",
+    "telefone": "(11) 94444-6666",
+    "imagem": "https://images.unsplash.com/photo-1529778873920-4da4926a72c2",
+    "historico": [
+      {
+        "data": "2025-04-18",
+        "descricao": "Primeira consulta veterinária."
+      },
+      {
+        "data": "2025-05-25",
+        "descricao": "Vacinação inicial completa."
+      }
+    ]
+  }
+]
